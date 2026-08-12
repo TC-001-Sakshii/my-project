@@ -38,12 +38,3 @@ def validate_customer(name, age):
 
     return True
 
-
-def calculate_order(items):
-    order = Order("  ", items)
-
-    return order.get_summary()
-
-
-
-print(calculate_order(items))
