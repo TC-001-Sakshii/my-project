@@ -38,4 +38,3 @@ def validate_customer(name, age):
 
     return True
 
-
