@@ -44,6 +44,3 @@ def calculate_order(items):
 
     return order.get_summary()
 
-
-
-print(calculate_order(items))
