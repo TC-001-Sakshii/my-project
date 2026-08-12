@@ -29,14 +29,7 @@ class Order:
         }
 
 
-def validate_customer(name, age):
-    if not name.strip():
-        return False
 
-    if age < 18:
-        return False
-
-    return True
 
 
 def calculate_order(items):
