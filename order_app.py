@@ -44,9 +44,6 @@ def calculate_order(items):
 
     return order.get_summary()
 
-items = [
-    {"name": "Laptop", "price": 50000, "quantity": 2},
-    {"name": "Mouse", "price": 1000, "quantity": 3}
-]
+
 
 print(calculate_order(items))
